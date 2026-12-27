@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "page": {
+    "width_mm": 210,
+    "height_mm": 297,
+    "margin_top_mm": 25.4,
+    "margin_bottom_mm": 25.4,
+    "margin_left_mm": 28.0,
+    "margin_right_mm": 25.4,
+    "header_mm": 15.0,
+    "footer_mm": 15.0
+  },
+  "figure": {
+    "max_width_mm": 150,
+    "min_raster_dpi": 300,
+    "caption_position": "below",
+    "numbering": "continuous"
+  },
+  "table": {
+    "style": "three-line",
+    "caption_position": "above",
+    "numbering": "continuous",
+    "repeat_header": true
+  },
+  "references": {
+    "style": "numeric",
+    "preferred_standard": "GB/T 7714（用户或期刊要求优先）",
+    "hanging_chars": 2
+  },
+  "styles": {
+    "Normal": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 12, "bold": false, "alignment": "justify", "line_spacing": 1.5, "space_before_pt": 0, "space_after_pt": 6, "first_line_chars": 2},
+    "Report Title": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 22, "bold": true, "alignment": "center", "line_spacing": 1.25, "space_before_pt": 120, "space_after_pt": 24},
+    "Report Subtitle": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 16, "bold": false, "alignment": "center", "line_spacing": 1.25, "space_before_pt": 0, "space_after_pt": 36},
+    "Report Metadata": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 14, "bold": false, "alignment": "center", "line_spacing": 1.5, "space_before_pt": 6, "space_after_pt": 6},
+    "Front Heading": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 16, "bold": true, "alignment": "center", "line_spacing": 1.5, "space_before_pt": 12, "space_after_pt": 12},
+    "Heading 1": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 16, "bold": true, "alignment": "left", "line_spacing": 1.5, "space_before_pt": 18, "space_after_pt": 12},
+    "Heading 2": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 14, "bold": true, "alignment": "left", "line_spacing": 1.5, "space_before_pt": 12, "space_after_pt": 6},
+    "Heading 3": {"east_asia": "SimHei", "latin": "Times New Roman", "size_pt": 12, "bold": true, "alignment": "left", "line_spacing": 1.5, "space_before_pt": 12, "space_after_pt": 6},
+    "Caption": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "center", "line_spacing": 1.0, "space_before_pt": 6, "space_after_pt": 6},
+    "Table Text": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "left", "line_spacing": 1.0, "space_before_pt": 0, "space_after_pt": 0},
+    "Equation": {"east_asia": "SimSun", "latin": "Cambria Math", "size_pt": 12, "bold": false, "alignment": "left", "line_spacing": 1.5, "space_before_pt": 6, "space_after_pt": 6},
+    "Reference": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 10.5, "bold": false, "alignment": "justify", "line_spacing": 1.25, "space_before_pt": 0, "space_after_pt": 3, "hanging_chars": 2},
+    "Header": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 9, "bold": false, "alignment": "center", "line_spacing": 1.0, "space_before_pt": 0, "space_after_pt": 0},
+    "Footer": {"east_asia": "SimSun", "latin": "Times New Roman", "size_pt": 9, "bold": false, "alignment": "center", "line_spacing": 1.0, "space_before_pt": 0, "space_after_pt": 0}
+  }
+}
